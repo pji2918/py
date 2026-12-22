@@ -12,7 +12,7 @@ def GetChosung(cha):
     )
 
 
-name = input()
+name: str = input()
 
 for i in name:
     print(GetChosung(i), "")
